@@ -760,6 +760,14 @@
     "date": "2026-10-15"
   },
   {
+    "name": "JACK",
+    "score": 208500,
+    "hits": 37,
+    "accuracy": 93,
+    "combo": 39,
+    "date": "2026-12-05"
+  },
+  {
     "name": "CALLUM",
     "score": 207100,
     "hits": 52,
