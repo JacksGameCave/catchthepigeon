@@ -921,6 +921,14 @@
   },
   {
     "name": "JACK",
+    "score": 125700,
+    "hits": 39,
+    "accuracy": 91,
+    "combo": 29,
+    "date": "2026-12-05"
+  },
+  {
+    "name": "JACK",
     "score": 124700,
     "hits": 38,
     "accuracy": 72,
