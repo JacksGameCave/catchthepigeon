@@ -1961,6 +1961,14 @@
   },
   {
     "name": "BOBBB",
+    "score": 2200,
+    "hits": 12,
+    "accuracy": 33,
+    "combo": 6,
+    "date": "2026-12-06"
+  },
+  {
+    "name": "BOBBB",
     "score": 1900,
     "hits": 9,
     "accuracy": 32,
