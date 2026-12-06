@@ -1896,6 +1896,14 @@
     "date": "2026-10-12"
   },
   {
+    "name": "BOBBB",
+    "score": 8600,
+    "hits": 25,
+    "accuracy": 28,
+    "combo": 5,
+    "date": "2026-12-06"
+  },
+  {
     "name": "JACK",
     "score": 6600,
     "hits": 29,
