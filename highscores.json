@@ -528,6 +528,14 @@
     "date": "2026-10-15"
   },
   {
+    "name": "JACK",
+    "score": 288200,
+    "hits": 38,
+    "accuracy": 97,
+    "combo": 46,
+    "date": "2026-12-07"
+  },
+  {
     "name": "MADS",
     "score": 287200,
     "hits": 42,
